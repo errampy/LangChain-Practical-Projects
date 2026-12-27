@@ -3,7 +3,7 @@
 .env
 .env.*
 !.env.example
-
+config.txt
 # Virtual environments
 venv/
 env/
